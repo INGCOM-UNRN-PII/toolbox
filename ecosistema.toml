@@ -135,7 +135,7 @@ carpeta = "java/documentacion/manual-herramientas-java"
 url = "https://github.com/INGCOM-UNRN-PII/manual-herramientas-java"
 tipo = "documentacion"
 perfiles = ["contenido"]
-estado = "sin-publicar"
+estado = "activo"
 
 [[repo]]
 nombre = "deckard-java"
